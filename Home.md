@@ -22,29 +22,29 @@
   </tr>
   <tr>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">介质</td>
+    <td class="tg-yw4l">Media</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">备案</td>
+    <td class="tg-yw4l">Filling; Register</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">安全事件处置</td>
+    <td class="tg-yw4l">Information security incident management</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">吴宇翔</td>
+    <td class="tg-yw4l">电子门禁系统 </td>
+    <td class="tg-yw4l">Electronic access control system</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
