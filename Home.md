@@ -14,10 +14,10 @@
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">Basketball</td>
-    <td class="tg-yw4l">Orange</td>
-    <td class="tg-yw4l">Apple</td>
-    <td class="tg-yw4l">Apple</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">机房</td>
+    <td class="tg-yw4l">Server room; Data center</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
   </tr>
 </table>
