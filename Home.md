@@ -7,11 +7,11 @@
     <th class="tg-yw4l"><b>后续翻译讨论</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Cat</td>
-    <td class="tg-yw4l">Soccer</td>
-    <td class="tg-yw4l">Apple</td>
-    <td class="tg-yw4l">Apple</td>
-    <td class="tg-yw4l">Apple</td>
+    <td class="tg-yw4l">刘洁</td>
+    <td class="tg-yw4l">等级保护</td>
+    <td class="tg-yw4l">Classfied Cybersecurity Protection Schema | Multi-Level Protection Schema</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l">Dog</td>
